@@ -1,0 +1,85 @@
+
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: #ebe4fa;
+  color: #333;
+  margin: 0;
+  height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #2c3e50;
+}
+
+.formulario {
+  text-align: center;
+}
+
+
+label {
+  font-size: 16px;
+  color: #444;
+}
+
+input {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  font-size: 17px;
+  width: 220px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+input:focus {
+  border-color: #3498db;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+#resultado {
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.mensaje-correcto {
+  background-color: #c8f7c5;
+  color: #145a32;
+  border: 1px solid #27ae60;
+  padding: 8px;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+.mensaje-error {
+  background-color: #f7c5c5;
+  color: #922b21;
+  border: 1px solid #e74c3c;
+  padding: 8px;
+  border-radius: 5px;
+  display: inline-block;
+}
